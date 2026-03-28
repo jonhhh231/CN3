@@ -1,0 +1,222 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px double #28C0BD;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+
+.header .header-list ul {
+    display: flex;
+}
+
+.header .header-list li {
+    list-style: none;
+}
+
+.header .header-list a {
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    color: #209074;
+}
+
+.header .header-logo {
+    margin-left: 20px;
+}
+
+.header .header-logo img {
+    width: 100px;
+    height: auto;
+}
+
+.header .header-search input {
+    height: 20px;
+}
+
+.header .header-search button {
+    height: 27px;
+    background-color: gray;
+    border: none;
+    border-radius: 2px;
+    color: white;
+}
+
+.header .header-search {
+    margin-right: 30px;
+}
+
+.content-cape {
+    display: flex;
+}
+
+.content-cape .image {
+    width: 1100px;
+    height: auto;
+    margin: 10px;
+}
+
+.content-cape .image img {
+    width: 100%;
+    height: auto;
+}
+
+.content-cape .description {
+    margin-left: 30px;
+    margin-right: 20px;
+}
+
+.content-cape .description h1 {
+    text-align: center;
+    color: #28C0BD;
+}
+
+.content-cape .description>p {
+    font-style: italic;
+    color: orange;
+    margin-top: 20px;
+    border-bottom: 3px solid #28C0BD;
+    padding-bottom: 5px;
+}
+
+.content-cape .description span {
+    color: #28C0BD;
+    font-weight: bold;
+}
+
+.content-cape .description img {
+    width: 20px;
+}
+
+.content-visit h1 {
+    text-align: center;
+    color: #28C0BD;
+}
+
+.content-visit .content-camau {
+    display: flex;
+    flex-direction: row;
+}
+
+.content-camau .image {
+    margin: 10px;
+}
+
+.content-camau .image img {
+    width: 600px;
+    height: auto;
+}
+
+.content-visit .content-camau .des {
+    margin-right: 20px;
+    margin-top: -5px;
+}
+
+.content-visit .content-camau .des p {
+    font-size: x-large;
+    font-style: italic;
+    color: rgb(131, 130, 130, 1);
+    text-align: justify;
+}
+
+.tour-regis {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tour-regis h1 {
+    width: 100%;
+    text-align: center;
+    color: #28C0BD;
+}
+
+.tour-regis .image {
+    margin: 10px;
+}
+
+.tour-regis .image img {
+    width: 950px;
+}
+
+.tour-regis h2 {
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: #28C0BD;
+    margin: 0;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.tour-regis .form {
+    margin-top: 10px;
+    margin-left: 40px;
+}
+
+.tour-regis .form .regisform {
+    background-color: #E7E3E4;
+    margin: 0;
+    padding: 20px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.tour-regis .form .regisform > div {
+    display: flex; /* label và input nằm ngang */
+    align-items: center; /* canh giữa theo chiều dọc */
+    margin-bottom: 25px;
+}
+
+.tour-regis .form .regisform label {
+    font-size: larger;
+    width: 150px;       /* khoảng cố định */
+    text-align: left;  /* chữ label sát phải */
+    margin-right: 20px; /* khoảng giữa label và input */
+}
+
+.tour-regis .form .regisform input{
+    height: 40px;
+    width: 360px;
+}
+
+.tour-regis .form .regisform select{
+    height: 40px;
+    width: 360px;
+}
+
+.tour-regis .footer{
+    width: 30%;
+    text-align: center;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.tour-regis .footer p{
+    text-align: center;
+    background-color: orange;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-around;
+    background-color: #0E7BC4;
+    margin-top: 30px;
+    padding-top: 20px;
+    padding-bottom: 15px;
+}
+
+.contact .content{
+    color: white;
+    width: 9%;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist\bootstrap-5.3.7-dist\css\bootstrap.css">
+    <script src="bootstrap-5.3.7-dist\bootstrap-5.3.7-dist\js\bootstrap.js"></script>
+    <link rel="stylesheet" href="style6.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> toi ten la dat</h1>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nisi aliquam dolores accusantium voluptatibus ea. Nihil laborum necessitatibus consectetur exercitationem provident sed quia eius modi? Aperiam officiis dicta voluptates perspiciatis nisi.</p>
+    <div class="container">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum aspernatur eum architecto repellendus, saepe vero reprehenderit. Delectus sunt molestiae impedit molestias quia. Nesciunt quasi vero libero quisquam labore qui ullam?</div>
+    <div class="row">
+        <div class="col-md-6">Cột 1</div>
+        <div class="col-md-6">Cột 2</div>
+    </div>
+    <div class="container">
+        <div class="row g-3">
+            <div class="col box ">Cột 1</div>
+            <div class="col box">Cột 2</div>
+            <div class="col box">Cột 3</div>
+            <div class="col box">Cột 3</div>
+        </div>
+    </div>
+    <div style="background-color: gray; padding: 20px;">
+        <div style="background-color: white; padding: 10px;">
+            Nội dung ở đây
+        </div>
+    </div>
+    <!-- trong class ta có thể chia 1 đối tượng thuộc nhiều class khác nhau mỗi loại class sẽ phân biệt bằng dấu phẩy-->
+
+    <div class="row g-3">
+        <div class="col-md-4 box">Cột 1</div>
+        <div class="col-md-4 box">Cột 2</div>
+        <div class="col-md-4 box">Cột 3</div> <!--lỗi là do để nguyên col là 1 phần tử nên khi dùng g thì nó bị tràn do mình đã định dạng padding border của nguyên cái col đó--> 
+    </div>
+
+    <div class="container">
+        <div class="row row-cols-4 gx-5">
+            <div class="col box" > box</div>
+            <div class="col box"> box</div>
+            <div class="col box"> box</div>
+            <div class="col box"> box</div>
+            <div class="col box"> box</div>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="row row-cols-4 gx-5">
+            <div class="col"><div class="box">box</div></div>
+            <div class="col"><div class="box">box</div></div>
+            <div class="col"><div class="box">box</div></div>
+            <div class="col"><div class="box">box</div></div>
+            <div class="col"><div class="box">box</div></div>
+        </div>
+    </div>
+
+</body>
+</html>

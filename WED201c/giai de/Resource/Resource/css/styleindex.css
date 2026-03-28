@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+}
+
+/* logo */
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.logo a {
+    display: flex;
+    justify-content: center;
+    width: 15%;
+    height: auto;
+}
+
+.logo img {
+    width: 100%;
+}
+
+/* content menu */
+
+.content-menu {
+    margin-top: 20px;
+    background-color: #E0DADA;
+    padding-top: .5px;
+    padding-bottom: .5px;
+}
+
+.content-menu ul {
+    display: flex;
+    justify-content: center;
+}
+
+.content-menu li {
+    list-style: none;
+    margin: auto 20px;
+}
+
+.content-menu a {
+    text-decoration: none;
+    color: #00539B;
+}
+
+/* content-title */
+
+.content-title {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.content-title h1 {
+    text-align: center;
+    color: #00539B;
+    font-size: xx-large;
+}
+
+/* laptop-content */
+
+.laptop-content {
+    display: flex;
+    justify-content: center;
+}
+
+.laptop-content .list-img {
+    display: flex;
+    width: 1000px;
+    height: 600px;
+    padding: 10px;
+    margin: 10px;
+    box-shadow: 1px 1px 5px gray, -1px -1px 5px gray;
+}
+
+.big-img {
+    width: 70%;
+}
+
+.big-img img {
+    width: 100%;
+    height: 100%;
+}
+
+.small-img {
+    width: 30%;
+}
+
+.small-img img {
+    width: 100%;
+    height: 20%;
+}
+
+.laptop-description {
+    overflow: hidden;
+    height: 620px;
+    margin: 10px;
+    box-shadow: 1px 1px 5px gray, -1px -1px 5px gray;
+}
+
+.laptop-content .laptop-description p {
+    margin: 35px;
+    border-bottom: 2px solid gray;
+}
+
+.laptop-description h2 {
+    margin-bottom: 35px;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+
+.sale {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.sale p {
+    text-align: center;
+    color: orange;
+}
+
+.sale .product {
+    height: 350px;
+    box-shadow: 1px 1px 5px gray, -1px -1px 5px gray;
+}
+
+.sale .product div {
+    padding: 5px;
+    margin-top: 33.99px;
+    background-color: orange;
+    color: white;
+    text-align: center;
+}
+
+.feedback .content {
+    display: flex;
+    align-items: center;
+}
+
+.feedback .content .img {
+    margin: 30px;
+}
+
+.feedback .content .img img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    background-color: #07A1C7;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.footer>div {
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.footer h3,.footer p{
+    color: white;
+}

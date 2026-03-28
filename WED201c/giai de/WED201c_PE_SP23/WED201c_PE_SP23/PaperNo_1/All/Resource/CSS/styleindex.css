@@ -1,0 +1,136 @@
+.Logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Logo>div {
+    margin: auto 15px;
+}
+
+.logoimg img {
+    width: 50%;
+}
+
+.contentmenu {
+    display: flex;
+}
+
+.contentmenu li {
+    margin: auto 15px;
+    list-style: none;
+    /* chỉnh sửa mark mỗi đầu của list element*/
+}
+
+.contentmenu a {
+    text-decoration: none;
+    color: #06A2C8;
+}
+
+.banner img {
+    width: 45%;
+}
+
+.banner {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.detail h1 {
+    text-align: center;
+    color: #06A2C8;
+    ;
+}
+
+.detail p {
+    font-style: italic;
+    color: #E4A154;
+    display: flex;
+    text-align: justify;
+}
+
+.footer {
+    display: flex;
+    background-color: #06A2C8;
+    color: white;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: -8px;
+}
+
+.footer .copyright {
+    width: 100%;
+    text-align: center;
+}
+
+.footer .form{
+    margin: auto 130px;
+}
+
+.tour{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.tour h1{
+    background-color: aqua;
+    color: white;
+}
+
+
+.tour .form-example{
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tour label{
+    min-width: 150px;
+}
+
+.tour .btn{
+    display: flex;
+    justify-content: center;
+}
+
+.tour .btn button{
+    padding: 10px 30px;
+    background-color: orange;
+    border-radius: 5px;
+    border: none;
+    color: white;
+}
+
+.tour .tour-content{
+    padding-top: 10px;
+    padding-left: 5px;
+    background-color: #E7E3E4;
+}
+
+.tour h1{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin: 0;
+}
+
+#last{
+    padding-bottom: 20px;
+}
+
+.tour .total-amount{
+    background-color: green;
+    text-align: center;
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#feetour{
+    padding-left: 50px;
+    color: orange;
+}

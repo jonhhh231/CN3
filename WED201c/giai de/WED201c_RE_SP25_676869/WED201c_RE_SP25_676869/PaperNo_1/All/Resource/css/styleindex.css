@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    border-bottom: 1px solid blue;
+}
+
+.header ul {
+    display: flex;
+    margin-left: 30px;
+}
+
+.header .menu li {
+    margin: auto 15px;
+    list-style: none;
+}
+
+.header .menu li a {
+    text-decoration: none;
+    color: #0D5089;
+}
+
+.header .logo {
+    margin-right: 60px;
+    margin-left: -70px;
+}
+
+.header .search {
+    margin-right: 40px;
+}
+
+.header .search button {
+    color: white;
+    background-color: orange;
+    border: none;
+    border-radius: 2px;
+    height: 25px;
+}
+
+.header .search input {
+    height: 25px;
+}
+
+.bestsellercontent h1 {
+    width: 100%;
+    text-align: center;
+    color: #0D5089;
+}
+
+.bestsellercontent {
+    display: flex;
+    flex-wrap: wrap;
+    /*dòng này cho phép xuống hàng khi dùng flex */
+    justify-content: center;
+}
+
+.bestsellercontent .infor span {
+    font-style: italic;
+    color: orange;
+    font-weight: bold;
+}
+
+.bestsellercontent .infor h2 {
+    color: #0D5089;
+}
+
+.bestsellercontent .infor h3 {
+    text-align: center;
+    color: orange;
+}
+
+.bestsellercontent .imgdes .img2 {
+    width: 45%;
+}
+
+.bestsellercontent .imgdes .img1 img {
+    width: 90%;
+}
+
+.bestsellercontent .imgdes .img2 img {
+    width: 100%;
+}
+
+.bestsellercontent .imgdes .imgsub {
+    display: flex;
+}
+
+.bestsellercontent .imgdes {
+    align-content: center;
+}
+
+.bestsellercontent .infor p {
+    font-size: larger;
+    text-align: justify;
+}
+
+.bestsellercontent .infor .inforsub {
+    margin-left: 30px;
+}
+
+.bestsellercontent .infor .inforsub p {
+    color: #0D5089;
+}
+
+.bestsellercontent .inforsub {
+    display: flex;
+    /* Cho các gift nằm ngang */
+    justify-content: center;
+    /* Canh giữa cả hàng */
+    gap: 40px;
+    /* Khoảng cách giữa các gift */
+    margin-top: 10px;
+}
+
+.bestsellercontent .inforsub .gift {
+    width: 250px;
+    /*Chiều rộng cố định mỗi gift (có thể chỉnh) */
+    align-items: center;
+}
+
+.bestsellercontent .inforsub .gift img {
+    width: 250px;
+    height: 200px;
+}
+
+.newyear {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.newyear h1 {
+    width: 100%;
+    text-align: center;
+}
+
+.newyear .sub {
+    display: flex;
+    flex-direction: column;
+    width: 17%;
+    border: rgb(156, 153, 153, 1) solid 2px;
+}
+
+.newyear .sub h3 {
+    color: white;
+    background-color: orange;
+    text-align: center;
+    font-size: larger;
+}
+
+.newyear .newyear2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.newyear .newyear2 .sub {
+    position: relative;
+}
+
+.newyear .newyear2 p {
+    position: absolute;
+    background-color: rgb(190, 184, 184, 0.5);
+    top: -19px;
+    left: 0;
+    font-size: larger;
+    color: white;
+    padding: 5px;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer h1 {
+    width: 100%;
+}
+
+.footer .image {
+    display: flexbox;
+    width: 50%;
+    justify-content: center;
+    align-content: center;
+    margin-left: 30px;
+}
+
+.footer .image img {
+    width: 95%;
+    height: auto;
+}
+
+.footer .content {
+    width: 45%;
+    font-size: x-large;
+    text-align: justify;
+    margin-left: 10px;
+}
+
+.footer>h1 {
+    text-align: center;
+    color: #0D5089;
+}
+
+.credit {
+    background-color: #0D5089;
+    padding-bottom: 3px;
+    padding-top: 5px;
+}
+
+.credit p,h5 {
+    text-align: center;
+    color: white;
+}

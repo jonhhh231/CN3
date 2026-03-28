@@ -1,0 +1,12 @@
+body {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url("img/image.jpg");
+    background-position: center;
+    background-attachment: fixed;
+}
+
+#para3 {
+    background-color: green;
+    color: black;
+}

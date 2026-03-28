@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+}
+
+/* header */
+
+.header {
+    display: flex;
+    justify-content: space-around;
+}
+
+.header .title p {
+    font-size: xx-large;
+}
+
+.header .title {
+    align-content: center;
+}
+
+.header .img img {
+    width: 350px;
+    height: 123px;
+}
+
+.header .title-last {
+    width: 20%;
+}
+
+.header .title-last p {
+    font-size: xx-large;
+}
+
+/* menu */
+
+.menu {
+    display: flex;
+    justify-content: center;
+    background-color: orange;
+}
+
+.menu ul {
+    display: flex;
+}
+
+.menu li {
+    list-style: none;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+}
+
+/* best seller content */
+
+.best-seller {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.best-seller h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 50px;
+}
+
+.best-seller .img1 {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 100px;
+}
+
+.best-seller .img1 div {
+    margin-left: auto;
+}
+
+.best-seller .img2 {
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 100px;
+}
+
+.best-seller .img2 div {
+    margin-right: auto;
+}
+
+.best-seller .descript {
+    background-color: orange;
+    color: white;
+    width: 20%;
+    text-align: center;
+    font-style: italic;
+    font-size: x-large;
+    position: absolute;
+    top: 110px;
+    right: 550px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.banner img {
+    width: 100%;
+    height: 200px;
+}
+
+.sale-off {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.sale-off h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 50px;
+}
+
+.sale-off .sub-sale {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.sale-off .sub-sale div {
+    width: 19%;
+}
+
+.sale-off .des {
+    text-align: justify;
+}
+
+.sale-off .des h2 {
+    color: orange;
+}
+
+.cus-content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cus-content h1 {
+    width: 100%;
+    text-align: center;
+}
+
+.cus-content .img {
+    margin: 5px;
+}
+
+.cus-content .img img {
+    height: 520px;
+    margin-left: 60px;
+}
+
+.cus-content .form {
+    background-color: rgb(214, 207, 207);
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+}
+
+.cus-content .form label {
+    width: 150px;
+    /* khoảng cố định */
+    text-align: left;
+    /* chữ label sát phải */
+    margin-right: 20px;
+    /* khoảng giữa label và input */
+    margin-left: 10px;
+}
+
+.cus-content .form>div {
+    display: flex;
+    /* label và input nằm ngang */
+    align-items: center;
+    /* canh giữa theo chiều dọc */
+    margin-bottom: 25px;
+}
+
+.cus-content .form select {
+    width: 160px;
+    height: 25px;
+}
+
+.cus-content .form input {
+    width: 200px;
+    height: 25px;
+}
+
+#adress input {
+    width: 260px;
+    height: 25px;
+}
+
+.cus-content .btn {
+    width: fit-content;
+    margin: auto;
+}
+
+.cus-content .btn p {
+    text-align: center;
+    background-color: orange;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+}
+
+.cus-content .footer {
+    background-color: aqua;
+    color: white;
+    padding: 5px;
+}
+
+.cus-content .footer h3{
+    text-align: center;
+}
+
+.cus-content .footer h2{
+    text-align: center;
+}
+
+.cus-content .full-form {
+    width: 650px;
+    margin-top: 6px;
+    margin-left: 70px;
+}
+
+.contact {
+    text-align: center;
+    color: white;
+    background-color: rgb(69, 62, 62);
+    padding: 10px;
+    margin-top: 30px;
+}

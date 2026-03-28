@@ -1,0 +1,146 @@
+body {
+    overflow-x: hidden;
+}
+
+.header-container {
+    padding: 0;
+}
+
+.headertotal {
+    display: flex;
+    align-items: flex-end;
+}
+
+.headertitle {
+    display: flex;
+    /* đây là điều kiện cho justify hoạt động*/
+    justify-content: center;
+    font-style: italic;
+    color: red;
+}
+
+.headerimg {
+    display: flex;
+    justify-content: center;
+    margin: 10px auto;
+}
+
+.headerimg img {
+    width: 150px;
+    height: 110px;
+}
+
+.headersearch{
+    padding-right: 20px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    background-color: #0EC1C4;
+    height: 50px;
+}
+
+.menu li.active {
+    background-color: #ed8116;
+}
+
+.infor h2 {
+    color: #28B5B7;
+    display: flex;
+    justify-content: center;
+}
+
+#first {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#first img {
+    width: 100%;
+    display: block;
+}
+
+#second {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#second img {
+    width: 65%;
+    height: auto;
+    display: block;
+}
+
+#third {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#third img {
+    width: 65%;
+    height: auto;
+    display: block;
+}
+
+.bestseller h1{
+    display: flex;
+    justify-content: center;
+    color: #2FB4B3;
+}
+
+#listsell{
+    display: flex;
+    justify-items: center;
+}
+
+#listsell img{
+    width: 360px;           
+    height: 342px;         
+}
+
+#listsell h3{
+    color: #E4A154;
+}
+
+.order h1{
+    display: flex;
+    justify-content: center;
+}
+
+.order img{
+    width: 600px;
+    height: 369px;
+    display: block;
+    margin: 0 auto;
+}
+
+.order form{
+    display: block;
+    margin: 0 auto;
+}
+
+.lefooter{
+    display: flex;
+    justify-content: center;
+    background-color: #10C1C5;
+    color: white;
+    padding: 15px 0 0;
+}
+
+@media only screen and (max-width:426px){
+    .headertotal{
+        flex-direction: column;
+        align-items: center;
+    }
+    .menu{
+         justify-content: flex-end;
+    }
+}

@@ -1,0 +1,165 @@
+body{
+    margin: 0;
+}
+
+/*header*/
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-bottom: 2px solid black;
+}
+
+.header .logo img{
+    width: 180px;
+}
+
+.header .search{
+    align-content: center;
+}
+
+.header .search input {
+    height: 20px;
+    width: 180px;
+}
+
+.header .search button{
+    height: 25px;
+    color: white;
+    background-color: orange;
+    border: none;
+    border-radius: 2px;
+}
+
+.header .menu {
+    align-content: center;
+}
+
+.best-seller{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.best-seller h1{
+    width: 100%;
+    text-align: center;
+    color: orange;
+}
+
+.best-seller .subimg{
+    width: 40%;
+    display: flex;
+    margin-left: 100px;
+    margin-right: 20px;
+}
+
+.best-seller .small-img {
+    display: flex;
+    flex-direction: column;
+    margin-right: 7px;
+}
+
+.best-seller .small-img img {
+    height: 220px;
+    margin-bottom:7px ;
+}
+
+.best-seller .big-img img{
+    height: 901px;
+}
+
+.best-seller .infor{
+    width: 40%;
+    margin-left: 90px;
+}
+
+.infor {
+    font-size: 20.5px;
+}
+
+.infor .head {
+    color: #08937F;
+    border-bottom: 1px solid black;
+}
+
+.infor del{
+    font-style: oblique;
+    color: red;
+}
+
+.infor .form label{
+    display: inline-block;
+    width: 60px;
+}
+
+.infor .form input {
+    width: 170px;
+    height: 15px;
+}
+
+.infor .btn {
+    display: flex;
+    justify-content: center;
+}
+
+.infor .btn div{
+    background-color: #08937F;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.new-year{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.new-year h1{
+    width: 100%;
+    color: orange;
+    text-align: center;
+}
+
+.new-year .img{
+    width: 20%;
+    height: 590px;
+    margin: auto;
+    text-align: center;
+    box-shadow: 2px 2px 2px 3px rgba(0, 0, 0, 0.3); 
+    border-radius: 5px;
+    display: flex;               /* biến thành flex box */
+    flex-direction: column;      /* xếp theo cột */
+    justify-content: flex-start; /* mặc định nội dung ở trên */
+}
+
+.new-year .img img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+
+.new-year .img > div{
+    position: relative;
+    width: fit-content;
+    padding: 10px;
+    background-color: #08937F;
+    border-radius: 5px;
+    margin-top:auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.footer{
+    text-align: center;
+    color: white;
+    background-color: #504C4B;
+    padding: 6px;
+}
+

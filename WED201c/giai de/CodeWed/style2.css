@@ -1,0 +1,26 @@
+#box1{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    border: 2px solid black;
+    margin: 20px;
+    padding: 10px;
+    position: fixed;
+    bottom: 20px; /* Dịch chuyển box1 lên 20px từ dưới cùng của viewport */
+
+    /* có 5 dạng position cơ bản trong css
+    1. static nó là dạng cơ bản khi khởi tạo 1 div
+    2. relative là nó dựa trên vị trí của chính nó, nếu có top, bottom, left, right thì nó sẽ dịch chuyển dựa trên vị trí ban đầu của nó
+    3. sticky nó sẽ dịch chuyển dựa trên vị trí của chính nó nhưng khi nó chạm đến một vị trí nào đó thì nó sẽ dính lại và đảm bảo vị trí của nó sẽ không trôi ra khỏi viewport
+    4. absolutely nó sẽ dịch chuyển dựa trên vị trí của cha nó, nếu không có cha thì nó sẽ dịch chuyển dựa trên body (cha nó là phần tử gần nhất có position khác static)
+    5. fixed nó sẽ giữ nguyên vị trí của nó dựa trên viewport của trang web*/
+}
+
+#box2{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    border: 2px solid black;
+    margin: 20px;
+    padding: 10px;
+}

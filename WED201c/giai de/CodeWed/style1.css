@@ -1,0 +1,15 @@
+#box1{
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to right, red, yellow);
+    border: 3px solid black;
+}
+
+#box2{
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to bottom, orange, green);
+    border: 3px solid black;
+    margin: 20px ;/* marging là phần không gian xung quanh div  */
+    padding: 30px; /* padding là phần không gian bên trong div và bao quanh văn bản theo thứ tự thì ta có margin -> border -> padding*/
+}

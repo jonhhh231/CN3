@@ -1,0 +1,128 @@
+body{
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+}
+
+/* .navbar-nav {
+    float: none;
+    text-align: center;
+}
+
+.navbar-nav > li {
+    float: none;
+    display: inline-block;
+} */
+
+.navbar-nav {
+    display: flex;
+    justify-content: center; /* căn giữa ngang */
+    width: 100%;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.content h2{
+    width: 100%;
+    text-align: center;
+}
+
+.content div{
+    width: 23.5%;
+    margin: auto;
+}
+
+.content img{
+    width: 100%;
+}
+
+.mansion {
+    margin-top: 20px;
+    margin-left: -2px;
+    margin-right: auto;
+}
+
+.mansion .image img{
+    width: 100%;
+    height: 430px;
+}
+
+.mansion .des {
+    font-size: 22px;
+}
+
+.mansion .des p {
+    text-align: justify;
+}
+
+.mansion .des h2{
+    text-align: center;
+    color: #0EC0C3;
+}
+
+.row {
+    display: flex;          /* row thành flex container */
+    align-items: stretch;   /* các cột cao bằng nhau */
+}
+
+.booking {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* căn giữa dọc */
+    align-items: center;     /* căn giữa ngang */
+    text-align: center;
+    margin: auto;
+}
+
+.booking p{
+    background-color: #0EC0C3;
+    padding-top:10px ;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: white;
+}
+
+.river {
+    margin-top: 20px;
+    margin-left: -2px;
+    margin-right: auto;
+}
+
+.river .image img{
+    width: 100%;
+    height: 445px;
+}
+
+.river .des {
+    font-size: 22px;
+}
+
+.river .des p {
+    text-align: justify;
+}
+
+.river .des h2{
+    text-align: center;
+    color: #0EC0C3;
+}
+
+.river .form button{
+    background-color: orange;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+}
+
+.footer{
+    text-align: center;
+    background-color: #0EC0C3;
+    padding: 10px;
+    color: white;
+}

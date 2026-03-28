@@ -1,0 +1,29 @@
+button {
+    background-color: #4CAF50; /* Green */
+    border: 2px solid #4CAF50;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+button:hover { /* hover là khi mình đưa con trỏ chuột vào nút */
+    background-color: white; /* White */
+    color: black;
+    border: 2px solid #4CAF50;
+}
+button:active { /* active là khi mình nhấn nút */
+    background-color: #45a049; /* Darker green */
+    color: white;
+}
+
+
+li:nth-child(odd) {
+    background-color: yellow; /* Light grey */
+    display: inline-block;
+}
